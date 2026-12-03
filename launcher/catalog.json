@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "recommendedEdition": "er-3.9.2",
+  "editions": [
+    {
+      "id": "er-3.9.2",
+      "version": "3.9.2",
+      "title": "Eternal Recurrence 3.9.2",
+      "fileName": "Eternal Recurrence 3.9.2 - GitHub.dat",
+      "saveGameVersion": "88154418-f1b9-4a46-8853-37745f27f38c",
+      "asset": {
+        "url": "https://github.com/Egraynn/Eternal-Recurrence/releases/download/v3.9.2/Eternal.Recurrence.dat",
+        "size": 278086478,
+        "sha256": "0741b54efba660775ad293caff37dc1a4888d513b9e58b92399a54f8a614680a"
+      }
+    }
+  ],
+  "packs": [
+    {
+      "id": "translation-fr",
+      "version": "1.0.0",
+      "kind": "translation",
+      "language": "fr",
+      "flag": "FR",
+      "label": "Traduction francaise",
+      "compatibleEditions": [
+        "er-3.9.2"
+      ],
+      "asset": {
+        "url": "https://github.com/Egraynn/Eternal-Recurrence/releases/download/launcher-packs-v1/ER-translation-fr-1.0.0.erpack",
+        "size": 180158,
+        "sha256": "1ffe1e9306812f73ed1ba5692790c237d8f5a8c783728430b54472be728525d0"
+      }
+    },
+    {
+      "id": "voices-en",
+      "version": "1.0.0",
+      "kind": "voices",
+      "language": "en",
+      "flag": "GB",
+      "label": "English voices",
+      "compatibleEditions": [
+        "er-3.9.2"
+      ],
+      "asset": {
+        "url": "https://github.com/Egraynn/Eternal-Recurrence/releases/download/launcher-packs-v1/ER-voices-en-1.0.0.erpack",
+        "size": 252397875,
+        "sha256": "c0c22d65954627768a40c8f6b34f2f5eb660ee94a406fda8a3b7a58036275c11"
+      }
+    },
+    {
+      "id": "voices-fr",
+      "version": "1.0.0",
+      "kind": "voices",
+      "language": "fr",
+      "flag": "FR",
+      "label": "Voix francaises",
+      "compatibleEditions": [
+        "er-3.9.2"
+      ],
+      "asset": {
+        "url": "https://github.com/Egraynn/Eternal-Recurrence/releases/download/launcher-packs-v1/ER-voices-fr-1.0.0.erpack",
+        "size": 476554020,
+        "sha256": "180dfc1b69f074fbee2f6ae49bb1d2b8e11da5a9fd4cc14aff632a45ec25c21a"
+      },
+      "requires": [
+        "translation-fr"
+      ]
+    }
+  ]
+}
