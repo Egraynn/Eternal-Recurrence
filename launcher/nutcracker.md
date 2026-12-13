@@ -6,7 +6,9 @@ Use this manual installation for the **Nutcracker (2.3.3)** beta of Legend of Gr
 
 **[Download Eternal Recurrence 3.10 (.dat, 278 MB)](https://github.com/Egraynn/Eternal-Recurrence/releases/download/v3.10/Eternal.Recurrence.dat)**
 
-With Grimrock closed, put the `.dat` in your `Dungeons` folder.
+With Grimrock closed, put the archive in your `Dungeons` folder as
+`Eternal Recurrence - GitHub.dat`. If you are updating a game in progress,
+keep the local filename that was used when the save was created.
 
 | Platform | Dungeons folder |
 | --- | --- |

@@ -3,8 +3,9 @@
 `catalog.json` lists installable editions and optional packs. The launcher
 reads it from the `main` branch. Keep visible labels in plain ASCII.
 
-- Each edition has an ID, a version, a local dungeon filename, and its
-  internal Grimrock save version.
+- Each edition has an ID, a version, and its internal Grimrock save version.
+  Recent launchers install every edition as `Eternal Recurrence - GitHub.dat`.
+  Older launchers still read the edition's `fileName` field.
 - Each pack has its own version, language, flag, label and explicit list of
   compatible edition IDs. French voices require the French translation.
 - Each download specifies its release URL, size in bytes and SHA-256.
