@@ -10,7 +10,8 @@ import zlib
 EDITION = "er-3.9.2"
 RELEASE = "https://github.com/Egraynn/Eternal-Recurrence/releases/download"
 PACKS = (
-    ("translation-fr", "translation", "fr", "FR", "Traduction francaise"),
+    ("translation-fr", "translation", "fr", "FR", "French translation"),
+    ("translation-es", "translation", "es", "ES", "Spanish translation"),
     ("voices-en", "voices", "en", "GB", "English voices"),
     ("voices-fr", "voices", "fr", "FR", "Voix francaises"),
 )
@@ -19,7 +20,13 @@ PACKS = (
 def members(data, kind, lang):
     if kind == "translation":
         root = data / "languages" / "Eternal Recurrence"
-        paths = [*root.glob(f"*.{lang}"), *(root / lang).glob("*.txt")]
+        directory = root / lang
+        paths = [*root.glob(f"*.{lang}"), *directory.glob("*.txt"), directory / "language.ini"]
+        fonts = directory / "fonts"
+        if fonts.is_dir():
+            paths.extend(path for path in fonts.iterdir()
+                         if path.suffix in {".dds", ".metrics"}
+                         and re.fullmatch(r"[A-Za-z0-9_-]+", path.stem))
     else:
         root = data / "acting" / lang
         paths = [path for path in root.rglob("*") if path.suffix.lower() in {".voice", ".wav"}]
@@ -70,6 +77,7 @@ def main():
     parser.add_argument("--version", default="1.0.0")
     parser.add_argument("--tag", default="launcher-packs-v1")
     parser.add_argument("--edition", action="append")
+    parser.add_argument("--pack", action="append", choices=[entry[0] for entry in PACKS])
     args = parser.parse_args()
     if not re.fullmatch(r"[0-9]+\.[0-9]+\.[0-9]+", args.version) or not re.fullmatch(r"[A-Za-z0-9][A-Za-z0-9_.-]*", args.tag):
         parser.error("Use a numeric major.minor.patch pack version and a simple release tag.")
@@ -78,7 +86,15 @@ def main():
     editions = args.edition or [EDITION]
     if not set(editions) <= {entry["id"] for entry in catalog["editions"]}:
         parser.error("Each compatible edition must appear in the catalog.")
-    catalog["packs"] = [pack(args.data, args.output, args.version, args.tag, editions, *entry) for entry in PACKS]
+    selected = set(args.pack or (entry[0] for entry in PACKS))
+    if args.pack:
+        records = {record["id"]: record for record in catalog["packs"]}
+    else:
+        records = {}
+    for entry in PACKS:
+        if entry[0] in selected:
+            records[entry[0]] = pack(args.data, args.output, args.version, args.tag, editions, *entry)
+    catalog["packs"] = list(records.values())
     (args.output / "catalog.json").write_text(json.dumps(catalog, indent=2) + "\n", encoding="ascii")
 
 

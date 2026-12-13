@@ -13,11 +13,23 @@
         "size": 278086478,
         "sha256": "0741b54efba660775ad293caff37dc1a4888d513b9e58b92399a54f8a614680a"
       }
+    },
+    {
+      "id": "er-3.10",
+      "version": "3.10",
+      "title": "Eternal Recurrence 3.10",
+      "fileName": "Eternal Recurrence 3.10 - GitHub.dat",
+      "saveGameVersion": "422257d0-563e-4215-884b-7cf000f071f1",
+      "asset": {
+        "url": "https://github.com/Egraynn/Eternal-Recurrence/releases/download/v3.10/Eternal.Recurrence.dat",
+        "size": 278096589,
+        "sha256": "612a75558f10282e0bb833a4ad97a96a95c2afd9e58493a312044cd08b1e36d1"
+      }
     }
   ],
   "packs": [
     {
-      "id": "translation-fr",
+      "id": "translation-fr-legacy",
       "version": "1.0.0",
       "kind": "translation",
       "language": "fr",
@@ -33,6 +45,38 @@
       }
     },
     {
+      "id": "translation-fr",
+      "version": "1.1.0",
+      "kind": "translation",
+      "language": "fr",
+      "flag": "FR",
+      "label": "French translation",
+      "compatibleEditions": [
+        "er-3.10"
+      ],
+      "asset": {
+        "url": "https://github.com/Egraynn/Eternal-Recurrence/releases/download/launcher-translations-v2/ER-translation-fr-1.1.0.erpack",
+        "size": 984521,
+        "sha256": "72977100f5cba311f8a4aafd01bf154ea67f80143c6e47b9c3697a98670176e3"
+      }
+    },
+    {
+      "id": "translation-es",
+      "version": "1.0.0",
+      "kind": "translation",
+      "language": "es",
+      "flag": "ES",
+      "label": "Spanish translation",
+      "compatibleEditions": [
+        "er-3.10"
+      ],
+      "asset": {
+        "url": "https://github.com/Egraynn/Eternal-Recurrence/releases/download/launcher-translations-v2/ER-translation-es-1.0.0.erpack",
+        "size": 980660,
+        "sha256": "c66dd7ac79855308bec91bc02909ad4d896f24591dd605120e0d07c62599a8ec"
+      }
+    },
+    {
       "id": "voices-en",
       "version": "1.0.0",
       "kind": "voices",
@@ -40,7 +84,8 @@
       "flag": "GB",
       "label": "English voices",
       "compatibleEditions": [
-        "er-3.9.2"
+        "er-3.9.2",
+        "er-3.10"
       ],
       "asset": {
         "url": "https://github.com/Egraynn/Eternal-Recurrence/releases/download/launcher-packs-v1/ER-voices-en-1.0.0.erpack",
@@ -56,7 +101,7 @@
       "flag": "FR",
       "label": "Voix francaises",
       "compatibleEditions": [
-        "er-3.9.2"
+        "er-3.10"
       ],
       "asset": {
         "url": "https://github.com/Egraynn/Eternal-Recurrence/releases/download/launcher-packs-v1/ER-voices-fr-1.0.0.erpack",
@@ -65,6 +110,25 @@
       },
       "requires": [
         "translation-fr"
+      ]
+    },
+    {
+      "id": "voices-fr-legacy",
+      "version": "1.0.0",
+      "kind": "voices",
+      "language": "fr",
+      "flag": "FR",
+      "label": "Voix francaises",
+      "compatibleEditions": [
+        "er-3.9.2"
+      ],
+      "asset": {
+        "url": "https://github.com/Egraynn/Eternal-Recurrence/releases/download/launcher-packs-v1/ER-voices-fr-1.0.0.erpack",
+        "size": 476554020,
+        "sha256": "180dfc1b69f074fbee2f6ae49bb1d2b8e11da5a9fd4cc14aff632a45ec25c21a"
+      },
+      "requires": [
+        "translation-fr-legacy"
       ]
     }
   ]
