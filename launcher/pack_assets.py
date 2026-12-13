@@ -10,8 +10,8 @@ import zlib
 EDITION = "er-3.9.2"
 RELEASE = "https://github.com/Egraynn/Eternal-Recurrence/releases/download"
 PACKS = (
-    ("translation-fr", "translation", "fr", "FR", "French translation"),
-    ("translation-es", "translation", "es", "ES", "Spanish translation"),
+    ("translation-fr", "translation", "fr", "FR", "Traduction francaise"),
+    ("translation-es", "translation", "es", "ES", "Traduccion al espanol"),
     ("voices-en", "voices", "en", "GB", "English voices"),
     ("voices-fr", "voices", "fr", "FR", "Voix francaises"),
 )

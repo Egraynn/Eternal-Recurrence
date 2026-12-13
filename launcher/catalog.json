@@ -50,7 +50,7 @@
       "kind": "translation",
       "language": "fr",
       "flag": "FR",
-      "label": "French translation",
+      "label": "Traduction francaise",
       "compatibleEditions": [
         "er-3.10"
       ],
@@ -66,7 +66,7 @@
       "kind": "translation",
       "language": "es",
       "flag": "ES",
-      "label": "Spanish translation",
+      "label": "Traduccion al espanol",
       "compatibleEditions": [
         "er-3.10"
       ],
